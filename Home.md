@@ -1,1 +1,1 @@
-- [Generalization of event matching](event-matching-generalization)
+- [Endpoints: generalization of event matching](event-matching-generalization)
