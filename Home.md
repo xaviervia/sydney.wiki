@@ -2,11 +2,11 @@ Patterns
 --------
 
 ### Conceptual
-- [Multidimensional event endpoints pattern](Multidimensional-Event-Endpoints-Pattern)
-- [Structured event naming pattern](Structured-Event-Naming-Pattern)
-- [Threaded events pattern](Threaded-Events-Pattern)
+- [Multidimensional Event Endpoints Pattern](Multidimensional-Event-Endpoints-Pattern)
+- [Structured Event Naming Pattern](Structured-Event-Naming-Pattern)
+- [Threaded Events Pattern](Threaded-Events-Pattern)
 
 ### Entities
-- [Subscription pattern](Subscription-Pattern)
-- [Venue pattern](Venue-Pattern)
-- [Endpoint pattern](Endpoint-Pattern)
+- [Subscription Pattern](Subscription-Pattern)
+- [Venue Pattern](Venue-Pattern)
+- [Endpoint Pattern](Endpoint-Pattern)
