@@ -1,9 +1,12 @@
 ```javascript
 // Simple character delimited hierarchical event naming
-// Event                ; Endpoint that will match it
-"structured:event:name" ; "structured:*:name";
-// Other endpoints that will also match are:
-"structured:*:*"; "**"; "structured:**"; "**:name"
+"structured:event:name"   // Event               
+"structured:*:name"       // Endpoint that will match it
+
+"structured:*:*"          // Other endpoints that will also match
+"**"
+"structured:**"
+"**:name"
 
 // Array-based hierarchical event naming
 ["structured", "event", "name"]; ["structured", "*", "name"]
