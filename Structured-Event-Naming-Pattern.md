@@ -9,7 +9,8 @@
 "**:name"
 
 // Array-based hierarchical event naming
-["structured", "event", "name"]; ["structured", "*", "name"]
+["structured", "event", "name"]  // Event
+["structured", "*", "name"]      // Endpoint
 ```
 
 **Structured Event Naming** refers to using event descriptions that reflect a hierarchy of events in the system. The premise is that the design of event oriented APIs should closely follow [REST](http://en.wikipedia.org/wiki/Representational_state_transfer) conventions: a hierarchical, path-like formation rule where the leftmost (or rightmost, depending on the convention) item is the most general one and further additions represent more specific resources. 
