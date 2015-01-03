@@ -2,7 +2,7 @@ Patterns
 --------
 
 ### Conceptual
-- [Multidimensional Event Endpoints Pattern](Multidimensional-Event-Endpoints-Pattern)
+- [Multidimensional Events Pattern](Multidimensional-Events-Pattern)
 - [Structured Event Naming Pattern](Structured-Event-Naming-Pattern)
 - [Threaded Events Pattern](Threaded-Events-Pattern)
 
