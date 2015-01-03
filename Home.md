@@ -10,3 +10,6 @@ Patterns
 - [Subscription Pattern](Subscription-Pattern)
 - [Venue Pattern](Venue-Pattern)
 - [Endpoint Pattern](Endpoint-Pattern)
+
+### Notations
+- [Object Pattern Notation](Object-Pattern-Notation)
