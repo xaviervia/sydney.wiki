@@ -19,3 +19,5 @@ text:"literal text"
 \*:escaping
 public|static:true
 ```
+
+To be implement as part of the [`object-pattern`](https://github.com/xaviervia/object-pattern)
